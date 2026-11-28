@@ -3,7 +3,7 @@
 <img src="app/static/images/logo.png" width="110" alt="لوگو">
 
 # ابزار مدیریت محصولات فروشگاه
-### WooCommerce Product Studio Pro
+### WooCommerce Product Studio
 
 **مدیریت حرفه‌ای محصولات ووکامرس، کاملاً روی کامپیوتر خودتان،
 
