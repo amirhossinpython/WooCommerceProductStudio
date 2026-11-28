@@ -5,7 +5,7 @@
 # ابزار مدیریت محصولات فروشگاه
 ### WooCommerce Product Studio Pro
 
-**مدیریت حرفه‌ای محصولات ووکامرس، کاملاً روی کامپیوتر خودتان، با رابط فارسی راست‌به‌چپ**
+**مدیریت حرفه‌ای محصولات ووکامرس، کاملاً روی کامپیوتر خودتان،
 
 [![دانلود](https://img.shields.io/badge/دانلود-نسخه_v1.0.0-3b82f6?style=for-the-badge)](https://github.com/amirhossinpython/WooCommerceProductStudio/releases/tag/v1.0.0)
 [![Releases](https://img.shields.io/badge/همه_نسخه‌ها-Releases-8b5cf6?style=for-the-badge)](https://github.com/amirhossinpython/WooCommerceProductStudio/releases)
